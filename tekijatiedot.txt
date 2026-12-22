@@ -1,0 +1,47 @@
+MELTEMI – TEKIJÄTIEDOT JA LISENSSIT
+
+Kartta- ja maastoaineisto
+  Ilmakuvat (ORTHOIMAGERY.ORTHOPHOTOS), korkeusmalli ja rakennukset (BD TOPO): © IGN – Géoplateforme,
+    Licence Ouverte / Etalab 2.0, https://geoservices.ign.fr  (rajattu, muunnettu ja yhdistetty)
+  Monacon rakennukset, kadut ja laiturit: © OpenStreetMapin tekijät, ODbL 1.0,
+    https://www.openstreetmap.org/copyright
+  Kaukaisen maaston korkeudet: Terrain Tiles (Mapzen / Tilezen, AWS Open Data),
+    https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+  Saari "Île du Grillon" on keksitty. Merikartta ei kelpaa oikeaan navigointiin.
+
+Mallit ja pintakuviot
+  Poly Haven, CC0, https://polyhaven.com
+  Hahmot ja liikkeet: Microsoft Rocketbox Avatar Library, MIT, © Microsoft Corporation,
+    https://github.com/microsoft/Microsoft-Rocketbox  (kevennetty ja muunnettu)
+  Vene, meri, taivas, pilvet, muut veneet ja satama on tehty tätä peliä varten.
+
+Ohjelmakirjastot (MIT)
+  three.js © three.js authors, https://threejs.org
+  meshoptimizer © Arseny Kapoulkine, https://github.com/zeux/meshoptimizer
+
+Äänet, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) – leikattu, suodatettu ja silmukoitu
+  "windy marina 01.wav", klankbeeld, https://freesound.org/people/klankbeeld/sounds/170545
+  "Yacht Rigging.wav", theplax, https://freesound.org/people/theplax/sounds/613857
+  "Campfire crackling - Loop", marb7e, https://freesound.org/people/marb7e/sounds/620324
+  "Diesel engine boat 4 loop 100307.wav", LG, https://freesound.org/people/LG/sounds/91533
+
+Äänet, CC0 / public domain
+  cliftonmcarlson https://freesound.org/people/cliftonmcarlson/sounds/254130
+  kyles https://freesound.org/people/kyles/sounds/450633
+  narfnarfsillywilly https://freesound.org/people/narfnarfsillywilly/sounds/57278
+  aerror https://freesound.org/people/aerror/sounds/350757
+  BenjaminNelan https://freesound.org/people/BenjaminNelan/sounds/353124
+  Kinoton https://freesound.org/people/Kinoton/sounds/468080
+  "Cicada orni", DavidDelon, https://commons.wikimedia.org/wiki/File:Cicada_orni.ogg
+  Kajuuttaillan naurut, lasit ja iskut: USC Optical Sound Effects Library (Craig Smith),
+    https://archive.org/details/Red_Library_Crowds_Men
+    https://archive.org/details/Red_Library_Crowds_Indoor_2
+    https://archive.org/details/Red_Library_Foley_Props_1
+    https://archive.org/details/Red_Library_Foley_Props_2
+    https://archive.org/details/Red_Library_Foley_Props_3
+    (leikattu, siistitty ja miksattu)
+
+Trailerin musiikki
+  Sävelletty ja syntetisoitu tätä traileria varten; ei sampleja eikä valmiita kappaleita.
+
+Dehler on valmistajansa tavaramerkki. Peli ei ole valmistajan tekemä eikä hyväksymä.
